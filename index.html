@@ -3,20 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohammad Shohel | Assistant Front Office Manager</title>
+  <title>Mohammad Shohel | Assistant Front Office Manager — InterContinental Dhaka</title>
   <link rel="stylesheet" href="styles.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
   <header class="navbar">
     <div class="container nav-content">
-      <a href="#" class="brand">MS<span>.</span></a>
-      <nav>
-        <a href="#about">About</a>
-        <a href="#expertise">Expertise</a>
-        <a href="#contact">Contact</a>
+      <a href="#" class="brand">
+        <span class="brand-emblem">I</span>
+        <span>M. SHOHEL</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#about">Profile</a>
+        <a href="#experience">Previously Worked</a>
+        <a href="#console">Console</a>
+        <a href="#contact" class="nav-cta">Contact</a>
       </nav>
     </div>
   </header>
@@ -24,125 +28,89 @@
   <main>
     <!-- Hero Section -->
     <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">InterContinental Dhaka</p>
+          <div class="status-pill">
+            <span class="dot"></span>
+            InterContinental Dhaka &bull; 1 Minto Road
+          </div>
           <h1>Mohammad Shohel</h1>
           <h2>Assistant Front Office Manager</h2>
           <p class="lead">
-            Delivering refined luxury hospitality, seamless guest experiences, and front office operational excellence at InterContinental Dhaka.
+            Elevating luxury hospitality, VIP guest relations, and front-of-house operational precision in the heart of Dhaka.
           </p>
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Get in Touch</a>
-            <a href="https://intercontinental.com/dhaka" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Hotel Website</a>
+            <a href="#contact" class="btn btn-gold">Direct Contact</a>
+            <a href="#experience" class="btn btn-ghost">Career History</a>
+            <a href="https://intercontinental.com/dhaka" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Hotel Portal &#8599;</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>Luxury Flagship</strong>
+              <span>InterContinental Dhaka</span>
+            </div>
+            <div class="metric">
+              <strong>Front Office</strong>
+              <span>VIP &amp; Lobby Ops</span>
+            </div>
+            <div class="metric">
+              <strong>Dhaka 1000</strong>
+              <span>Bangladesh</span>
+            </div>
           </div>
         </div>
 
-        <!-- Digital Business Card Preview -->
-        <aside class="card-preview" aria-label="Digital Business Card">
+        <!-- Elevated Digital Business Card -->
+        <aside class="card-showcase" aria-label="Digital Business Card">
+          <div class="card-top-bar">
+            <span>OFFICIAL CARD</span>
+            <span>IHG &bull; DHAKA</span>
+          </div>
           <div class="card-header">
             <div class="emblem">I</div>
             <div class="hotel-title">INTERCONTINENTAL<span>.</span></div>
-            <div class="hotel-city">DHAKA</div>
+            <div class="hotel-city">D H A K A</div>
           </div>
           <div class="card-body">
             <h3>Mohammad Shohel</h3>
             <p class="role">Assistant Front Office Manager</p>
-            <hr />
+            <div class="divider"></div>
             <ul class="card-details">
-              <li><strong>Email:</strong> <a href="mailto:mohammad.shohel@intercontinental-dhaka.com">mohammad.shohel@intercontinental-dhaka.com</a></li>
-              <li><strong>Mob:</strong> <a href="tel:+8801713235697">+880 1713-235697</a></li>
-              <li><strong>Tel:</strong> <a href="tel:+880255663030">+880 2 55663030</a></li>
-              <li><strong>Fax:</strong> +880 2 22222608</li>
-              <li><strong>Address:</strong> 1 Minto Road, Dhaka 1000, Bangladesh</li>
-              <li><strong>Web:</strong> <a href="https://intercontinental.com/dhaka" target="_blank" rel="noopener noreferrer">intercontinental.com/dhaka</a></li>
+              <li>
+                <span class="label">Email</span>
+                <a href="mailto:mohammad.shohel@intercontinental-dhaka.com">mohammad.shohel@intercontinental-dhaka.com</a>
+              </li>
+              <li>
+                <span class="label">Mobile</span>
+                <a href="tel:+8801713235697">+880 1713-235697</a>
+              </li>
+              <li>
+                <span class="label">Tel</span>
+                <a href="tel:+880255663030">+880 2 55663030</a>
+              </li>
+              <li>
+                <span class="label">Fax</span>
+                <span>+880 2 22222608</span>
+              </li>
+              <li>
+                <span class="label">Address</span>
+                <span>1 Minto Road, Dhaka 1000, Bangladesh</span>
+              </li>
+              <li>
+                <span class="label">Web</span>
+                <a href="https://intercontinental.com/dhaka" target="_blank" rel="noopener noreferrer">intercontinental.com/dhaka</a>
+              </li>
             </ul>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section section-light">
+    <!-- Profile & Core Pillars -->
+    <section id="about" class="section section-ivory">
       <div class="container">
         <div class="section-header">
-          <span class="section-tag">Profile</span>
-          <h2>Hospitality Leadership</h2>
-        </div>
-        <p class="about-text">
-          Serving as Assistant Front Office Manager at InterContinental Dhaka, located at 1 Minto Road, Dhaka, I specialize in overseeing front-of-house operations, elevating VIP guest relations, leading front office teams, and maintaining international luxury service standards.
-        </p>
-      </div>
-    </section>
-
-    <!-- Expertise Section -->
-    <section id="expertise" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Core Competencies</span>
-          <h2>Areas of Expertise</h2>
-        </div>
-        <div class="grid-3">
-          <div class="feature-box">
-            <h3>Front Office Operations</h3>
-            <p>Streamlining check-in/check-out workflows, room inventory coordination, and daily lobby management for seamless guest journeys.</p>
-          </div>
-          <div class="feature-box">
-            <h3>Guest Relations & VIP Care</h3>
-            <p>Personalizing stays for diplomatic, corporate, and leisure travelers while resolving guest inquiries with poise and precision.</p>
-          </div>
-          <div class="feature-box">
-            <h3>Team Leadership & Standards</h3>
-            <p>Mentoring front desk, concierge, and guest service associates to uphold brand benchmarks and service excellence.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section section-dark">
-      <div class="container contact-grid">
-        <div>
-          <span class="section-tag gold">Direct Contact</span>
-          <h2>Connect with Mohammad Shohel</h2>
-          <p class="contact-sub">
-            For corporate inquiries, guest assistance, or hospitality networking at InterContinental Dhaka:
-          </p>
-          <div class="contact-list">
-            <div class="contact-item">
-              <span>Email</span>
-              <a href="mailto:mohammad.shohel@intercontinental-dhaka.com">mohammad.shohel@intercontinental-dhaka.com</a>
-            </div>
-            <div class="contact-item">
-              <span>Mobile</span>
-              <a href="tel:+8801713235697">+880 1713-235697</a>
-            </div>
-            <div class="contact-item">
-              <span>Telephone</span>
-              <a href="tel:+880255663030">+880 2 55663030</a>
-            </div>
-            <div class="contact-item">
-              <span>Fax</span>
-              <p>+880 2 22222608</p>
-            </div>
-            <div class="contact-item">
-              <span>Location</span>
-              <p>InterContinental Dhaka, 1 Minto Road, Dhaka 1000, Bangladesh</p>
-            </div>
-            <div class="contact-item">
-              <span>Official Website</span>
-              <a href="https://intercontinental.com/dhaka" target="_blank" rel="noopener noreferrer">intercontinental.com/dhaka</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2026 Mohammad Shohel &bull; Assistant Front Office Manager, InterContinental Dhaka</p>
-    </div>
-  </footer>
-</body>
-</html>
+          <span class="eyebrow">Executive Profile</span>
+          <h2>
